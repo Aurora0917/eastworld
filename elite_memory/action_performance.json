@@ -1,0 +1,26 @@
+{
+  "complete_daily_social_report": {
+    "success": 0,
+    "total": 0
+  },
+  "complete_collect_anomalous_plant": {
+    "success": 0,
+    "total": 0
+  },
+  "complete_collect_battery_from_generator": {
+    "success": 0,
+    "total": 0
+  },
+  "complete_daily_personal_report": {
+    "success": 0,
+    "total": 0
+  },
+  "complete_collect_ship_components": {
+    "success": 0,
+    "total": 0
+  },
+  "complete_bunker_key_quest": {
+    "success": 0,
+    "total": 0
+  }
+}
