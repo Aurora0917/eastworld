@@ -22,5 +22,9 @@
   "complete_bunker_key_quest": {
     "success": 0,
     "total": 0
+  },
+  "move_in_direction": {
+    "success": 11,
+    "total": 198
   }
 }

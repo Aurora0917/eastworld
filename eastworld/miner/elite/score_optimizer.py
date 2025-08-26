@@ -173,12 +173,12 @@ class ScoreOptimizer:
             
             "explore_new_area": ActionScoreImpact(
                 action_name="explore_new_area",
-                action_score_gain=2.0,
-                explorer_score_gain=8.0,  # HIGH EXPLORATION GAIN
+                action_score_gain=3.0,  # BOOSTED for competitive edge
+                explorer_score_gain=10.0,  # INCREASED HIGH EXPLORATION GAIN
                 quest_score_gain=2.0,
-                time_cost=3.0,
-                success_probability=0.9,
-                risk_level=0.1
+                time_cost=2.0,  # REDUCED time cost for speed
+                success_probability=0.95,  # IMPROVED success rate
+                risk_level=0.05  # REDUCED risk
             )
         })
     

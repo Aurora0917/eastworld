@@ -446,17 +446,17 @@ class EliteNavigationSystem:
     def _calculate_exploration_value(self, direction: str) -> float:
         """Calculate exploration value for a direction"""
         
-        # Base exploration value
-        base_value = 1.0
+        # Base exploration value - BOOSTED for competitive edge
+        base_value = 2.0  # INCREASED from 1.0 for higher Explorer scores
         
         # Reduce value for recently explored directions
         recent_movements = list(self.movement_history)[-10:]
         direction_frequency = sum(1 for move in recent_movements if move["direction"] == direction)
         frequency_penalty = direction_frequency * 0.2
         
-        # Increase value for directions we haven't moved in
+        # Increase value for directions we haven't moved in - ENHANCED
         if direction not in [move["direction"] for move in recent_movements]:
-            base_value += 0.3
+            base_value += 0.5  # INCREASED bonus for new directions
             
         # Adjust based on historical success in this direction
         success_rate = self.movement_success_rates[direction]

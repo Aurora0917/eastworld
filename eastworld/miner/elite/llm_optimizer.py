@@ -139,23 +139,16 @@ Response format: {{"action": "action_name", "parameters": {{}}, "reasoning": "ac
             
             "fast_action_selection": PromptTemplate(
                 name="fast_action_selection", 
-                template="""
-ELITE EASTWORLD AGENT - RAPID DECISION MODE
-
-Current: {environment}
-Inventory: {inventory}
+                template="""Env: {environment}
+Items: {inventory}
 Quest: {active_quest}
 
-Choose optimal action from: {actions}
-
-Prioritize: Quest completion > Resource collection > Exploration
-
-Action: {{"action": "name", "parameters": {{}}}}
-""",
+SPEED: Quest(70%), Explore(15%)
+Action:""",
                 model_tier=ModelTier.FAST,
-                max_tokens=100,
+                max_tokens=30,  # ULTRA-FAST: Minimal tokens  
                 temperature=0.0,
-                cache_duration=60
+                cache_duration=300  # SPEED: Longer cache
             ),
             
             "npc_interaction": PromptTemplate(
@@ -276,7 +269,7 @@ IMMEDIATE RESPONSE REQUIRED:
 Emergency Response: {{"action": "immediate_action", "reasoning": "emergency_logic"}}
 """,
                 model_tier=ModelTier.FAST,
-                max_tokens=100,
+                max_tokens=20,  # ULTRA-FAST: Emergency speed
                 temperature=0.0,
                 cache_duration=0  # No caching for emergencies
             )
